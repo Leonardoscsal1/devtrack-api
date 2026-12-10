@@ -1,0 +1,13 @@
+node_modules/
+coverage/
+uploads/
+src/generated/
+
+.env
+.env.*
+!.env.example
+
+.postman/
+postman/
+
+*.log
