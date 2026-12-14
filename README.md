@@ -530,13 +530,25 @@ Essas ferramentas são utilizadas durante o desenvolvimento e contribuem para a 
 
 ## Deploy
 
-O projeto será disponibilizado publicamente utilizando:
+A DevTrack API está disponível publicamente nos seguintes endereços:
 
-- Render: hospedagem da API.
-- Neon: hospedagem do banco PostgreSQL.
-- Cloudinary: armazenamento de imagens.
+- **API:**  https://devtrack-api-qhxk.onrender.com/api
+- **Documentação Swagger:**  https://devtrack-api-qhxk.onrender.com/api/docs
+- **Repositório:** https://github.com/Leonardoscsal1/devtrack-api
 
-URL da API em produção: Em breve.
+### Infraestrutura de produção
+
+| Serviço    | Finalidade                    |
+|---         |---                            |
+| Render     | Hospedagem da API             |
+| Neon       | Banco de dados PostgreSQL     |
+| Cloudinary | Armazenamento de imagens      |
+| GitHub     | Versionamento do código-fonte |
+
+> A aplicação utiliza o plano gratuito do Render, podendo
+> apresentar uma demora no primeiro acesso após um período
+> de inatividade.
+
 
 ## Requisitos do trabalho final
 
