@@ -91,8 +91,6 @@ flowchart LR
 
 ## Estrutura de pastas
 
-## Estrutura de pastas
-
 ```text
 devtrack-api/
 ├── .vscode/
@@ -189,7 +187,6 @@ PORT=3000
 DATABASE_URL="postgresql://postgres:SENHA@localhost:5432/devtrack?schema=public"
 
 JWT_SECRET="SUA_CHAVE_SECRETA"
-
 CLOUDINARY_CLOUD_NAME=
 CLOUDINARY_API_KEY=
 CLOUDINARY_API_SECRET=
@@ -198,8 +195,6 @@ CLOUDINARY_API_SECRET=
 Crie o banco de dados devtrack no PostgreSQL.
 
 Preencha as variáveis com suas próprias credenciais.
-
-Nunca compartilhe ou envie o arquivo .env ao GitHub.
 
 ### 4. Configurar o banco de dados
 
@@ -532,14 +527,14 @@ Essas ferramentas são utilizadas durante o desenvolvimento e contribuem para a 
 
 A DevTrack API está disponível publicamente nos seguintes endereços:
 
-- **API:**  https://devtrack-api-qhxk.onrender.com/api
-- **Documentação Swagger:**  https://devtrack-api-qhxk.onrender.com/api/docs
+- **API:** https://devtrack-api-qhxk.onrender.com/api
+- **Documentação Swagger:** https://devtrack-api-qhxk.onrender.com/api/docs
 - **Repositório:** https://github.com/Leonardoscsal1/devtrack-api
 
 ### Infraestrutura de produção
 
 | Serviço    | Finalidade                    |
-|---         |---                            |
+| ---------- | ----------------------------- |
 | Render     | Hospedagem da API             |
 | Neon       | Banco de dados PostgreSQL     |
 | Cloudinary | Armazenamento de imagens      |
@@ -548,7 +543,6 @@ A DevTrack API está disponível publicamente nos seguintes endereços:
 > A aplicação utiliza o plano gratuito do Render, podendo
 > apresentar uma demora no primeiro acesso após um período
 > de inatividade.
-
 
 ## Requisitos do trabalho final
 
@@ -564,7 +558,7 @@ A DevTrack API está disponível publicamente nos seguintes endereços:
 | Upload de arquivos        | Multer e Cloudinary                                   |
 | Documentação              | Swagger e README                                      |
 | Autenticação              | JWT e Bcrypt                                          |
-| Deploy público            | Render e Neon — pendente de publicação                |
+| Deploy público            | Render e Neon                                         |
 
 ## Contexto acadêmico
 
