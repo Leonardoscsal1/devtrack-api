@@ -91,24 +91,27 @@ flowchart LR
 
 ## Estrutura de pastas
 
+## Estrutura de pastas
+
+```text
 devtrack-api/
 ├── .vscode/
-│ └── settings.json
+│   └── settings.json
 ├── prisma/
-│ ├── migrations/
-│ └── schema.prisma
+│   ├── migrations/
+│   └── schema.prisma
 ├── src/
-│ ├── config/
-│ ├── controllers/
-│ ├── docs/
-│ ├── middlewares/
-│ ├── repositories/
-│ ├── routes/
-│ ├── services/
-│ ├── utils/
-│ ├── validators/
-│ ├── app.js
-│ └── server.js
+│   ├── config/
+│   ├── controllers/
+│   ├── docs/
+│   ├── middlewares/
+│   ├── repositories/
+│   ├── routes/
+│   ├── services/
+│   ├── utils/
+│   ├── validators/
+│   ├── app.js
+│   └── server.js
 ├── tests/
 ├── .env.example
 ├── .gitignore
@@ -120,6 +123,7 @@ devtrack-api/
 ├── package.json
 ├── package-lock.json
 └── README.md
+```
 
 ## Modelagem do banco de dados
 
@@ -164,7 +168,7 @@ Antes de executar o projeto, é necessário possuir:
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU_USUARIO/devtrack-api.git
+git clone https://github.com/Leonardoscsal1/devtrack-api.git
 cd devtrack-api
 ```
 
@@ -244,8 +248,6 @@ incluindo autenticação e upload de arquivos.
 
 ### Usuários
 
-### Usuários
-
 | Método | Rota              | Descrição             |
 | ------ | ----------------- | --------------------- |
 | GET    | /api/users/me     | Consultar perfil      |
@@ -261,8 +263,8 @@ incluindo autenticação e upload de arquivos.
 | GET    | /api/skills/:id | Buscar habilidade    |
 | POST   | /api/skills     | Cadastrar habilidade |
 
-A edição e a exclusão de habilidades do catálogo geral
-estão bloqueadas e retornam o código HTTP 403.
+A edição de habilidades do catálogo geral não está disponível.
+A exclusão é bloqueada e retorna o código HTTP 403.
 
 Os usuários podem cadastrar e consultar habilidades,
 além de gerenciar as habilidades associadas ao próprio perfil.
@@ -394,6 +396,9 @@ O banco de dados armazena somente a URL da imagem.
 O progresso de um projeto é calculado com base na
 quantidade de tarefas concluídas.
 
+O campo pendingTasks representa todas as tarefas ainda não
+concluídas, incluindo aquelas em andamento.
+
 ```text
 Progresso = (Tarefas concluídas / Total de tarefas) × 100
 ```
@@ -411,6 +416,15 @@ e a primeira avaliação de uma habilidade.
 ```text
 Evolução = Última nota - Primeira nota
 ```
+
+A evolução é expressa em pontos, podendo ser positiva,
+negativa ou igual a zero.
+
+A média geral considera todas as avaliações do estudante.
+
+O totalSkills contabiliza as habilidades associadas ao perfil,
+enquanto o array skills apresenta as habilidades que possuem
+avaliações registradas.
 
 Também são calculados indicadores como média, maior nota,
 menor nota e quantidade de avaliações.
@@ -550,7 +564,10 @@ URL da API em produção: Em breve.
 ## Desenvolvedores
 
 - Leonardo Santos
-- Adicionar demais integrantes, caso existam.
+- Pedro Henrique Mendes
+- Luiz Henrique Pêgo
+- Cristian Afonso
+- Everton Gabriel
 
 ## Finalidade
 
